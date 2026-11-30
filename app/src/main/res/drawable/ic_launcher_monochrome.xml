@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Prumo: ícone temporário "P de Prumo" (monochrome) -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <group android:translateX="2" android:translateY="-1">
+        <path android:fillColor="#000000" android:pathData="M44.5,30 L44.5,30 A3.5,3.5 0 0 1 48,33.5 L48,56.5 A3.5,3.5 0 0 1 41,56.5 L41,33.5 A3.5,3.5 0 0 1 44.5,30 Z" />
+        <path android:strokeColor="#000000" android:strokeWidth="7"
+            android:strokeLineCap="round" android:strokeLineJoin="round"
+            android:pathData="M44.5,33.5 H56 A11,11 0 0 1 56,55.5 H44.5" />
+        <path android:fillColor="#000000" android:pathData="M43.5,58 H45.5 V68 H43.5 Z" />
+        <path android:fillColor="#000000" android:strokeColor="#000000" android:strokeWidth="1.5"
+            android:strokeLineJoin="round" android:pathData="M39.5,67.5 H49.5 V71 L44.5,79.5 L39.5,71 Z" />
+    </group>
+</vector>
